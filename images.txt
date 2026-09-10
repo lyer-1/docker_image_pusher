@@ -19,4 +19,5 @@
 #vllm/vllm-openai:nightly
 #dr34m/openclaw:latest
 #intel/vllm:latest
-intelanalytics/ipex-llm-inference-cpp-xpu:2.2.0-SNAPSHOT
+#intelanalytics/ipex-llm-inference-cpp-xpu:2.2.0-SNAPSHOT
+intel/vllm:0.21.0-xpu
