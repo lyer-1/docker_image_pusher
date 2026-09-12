@@ -1,6 +1,6 @@
 #containrrr/watchtower:latest
 #infiniflow/ragflow:latest
-#ollama/ollama:0.17.6
+ollama/ollama:0.34.0
 #dyrnq/open-webui:latest
 #n8nio/n8n
 #containrrr/watchtower:latest-dev
@@ -20,4 +20,4 @@
 #dr34m/openclaw:latest
 #intel/vllm:latest
 #intelanalytics/ipex-llm-inference-cpp-xpu:2.2.0-SNAPSHOT
-intel/vllm:0.21.0-xpu
+#intel/vllm:0.21.0-xpu
