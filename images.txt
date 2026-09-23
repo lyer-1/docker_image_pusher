@@ -1,7 +1,7 @@
 #containrrr/watchtower:latest
 #infiniflow/ragflow:latest
-ollama/ollama:0.34.0
-#dyrnq/open-webui:latest
+#ollama/ollama:0.34.0
+dyrnq/open-webui:v0.11.4-ollama
 #n8nio/n8n
 #containrrr/watchtower:latest-dev
 #vllm/vllm-openai:latest
